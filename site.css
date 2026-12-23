@@ -302,3 +302,13 @@ dialog .hint{font-size:14.5px;line-height:1.55}
   .controls{bottom:9px}
   .arrows button{height:40px;width:40px}
 }
+
+/* Typography: distinct editorial headings, technical labels and readable body copy. */
+:root{--display:Georgia,"Times New Roman","Songti SC",SimSun,serif;--technical:"Trebuchet MS",Arial,"PingFang SC","Microsoft Yahei",sans-serif}
+.slide h1,.slide h2{font-family:var(--display);font-weight:700;letter-spacing:-.045em;line-height:1.08}
+.section h2,dialog h2{font-family:var(--display);letter-spacing:-.035em}
+.kicker,#nav a,#switch,.category span,summary{font-family:var(--technical)}
+.kicker{letter-spacing:.17em}
+.actions .btn{flex:0 1 auto;padding-inline:24px}
+:lang(zh-Hans) :is(h1,h2){font-family:"Songti SC","Noto Serif CJK SC",SimSun,serif;letter-spacing:0}
+@media(max-width:640px){.slide h1,.slide h2{font-size:clamp(35px,9.2vw,55px);overflow-wrap:normal}.actions .btn{padding-inline:20px}.section h2{letter-spacing:-.025em}}
