@@ -70,8 +70,8 @@ function changeSlide(n) {
     photos[i].classList.toggle('live', i === slide);
   });
   const explore = $('#explore');
-  explore.href = ['#products', '#services', '#contact'][slide];
-  explore.textContent = t(['Explore Products','Our Services','Contact Us'][slide],['浏览产品','采购服务','联系我们'][slide]);
+  explore.href = ['#products', '#services', '#about'][slide];
+  explore.textContent = t(['Explore Products','Our Services','About Us'][slide],['浏览产品','采购服务','关于我们'][slide]);
 }
 indicators.forEach((el,i) => el.onclick = () => changeSlide(i));
 $('#forward').onclick = () => changeSlide(slide + 1);
@@ -130,8 +130,6 @@ categories.forEach((button,i) => button.onclick = () => {
   $('#product-image').src = button.querySelector('img').src;
   $('#examples').textContent = t(...productInfo[i][0]);
   $('#requirements').textContent = t(...productInfo[i][1]);
-  const subject = t('Parts inquiry - ', '航材询价 - ') + $('#product-name').textContent;
-  $('#product-mail').href = 'mailto:' + sales + '?subject=' + encodeURIComponent(subject);
   openDialog(detail);
 });
 
